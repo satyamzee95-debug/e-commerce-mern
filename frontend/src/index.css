@@ -1,0 +1,11 @@
+/* Tailwind directives temporarily removed to stop @tailwind unknown rule error.
+   Tailwind setup can be re-enabled after build config is fixed. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f9fafb; /* Light gray background */
+}
+
